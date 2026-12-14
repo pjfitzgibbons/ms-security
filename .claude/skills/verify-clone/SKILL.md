@@ -19,6 +19,8 @@ passed; exit 1 means at least one line starts with `FAIL`.
 
 - `README.md`, `CLAUDE.md` and `.gitmodules` exist at the umbrella root, and no `.mcp.json` does
   (it would reach every repo below it).
+- The root carries `.claude/settings.json` and `.claude/hooks/no_ai_attribution.py`, because a
+  session launched at the umbrella root reads its own `settings.json` only.
 - Every submodule in `.gitmodules` is populated.
 - Each submodule's pinned commit is on a remote branch. A pin on an unpushed commit leaves
   `--recurse-submodules` clones broken.
@@ -37,4 +39,5 @@ line verbatim, with the pin or path involved.
   Push or merge it, then bump the pin and push the umbrella.
 - **`... empty`:** the pin or `.gitmodules` URL does not resolve. Check the URL, including after a
   repo rename.
-- **`lacks .claude/settings.json`:** the repo has no Claude config; copy it from `ms-security-docs`.
+- **`lacks .claude/settings.json`** or **`lacks the attribution hook`:** the repo (or the umbrella root)
+  has no Claude config; copy `.claude/settings.json` and the two hook files from `ms-security-docs`.

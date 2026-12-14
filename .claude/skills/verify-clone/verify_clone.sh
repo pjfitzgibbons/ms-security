@@ -17,6 +17,9 @@ ok "cloned $URL at $(git rev-parse --short HEAD)"
 for f in README.md CLAUDE.md .gitmodules; do
   [ -f "$f" ] && ok "$f present" || fail "$f missing"
 done
+# The umbrella root is a launch directory too, and settings.json is read from the launch directory only.
+[ -f .claude/settings.json ] && ok "root has .claude/settings.json" || fail "root lacks .claude/settings.json"
+[ -f .claude/hooks/no_ai_attribution.py ] && ok "root has the attribution hook" || fail "root lacks the attribution hook"
 [ -e .mcp.json ] && fail "umbrella root carries .mcp.json (it would reach every repo below)" || ok "no .mcp.json at the root"
 
 # One entry per submodule: path, pinned commit, populated, pin on the remote default branch.
