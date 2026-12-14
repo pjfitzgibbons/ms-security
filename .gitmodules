@@ -1,6 +1,6 @@
 [submodule "ms-security-docs"]
 	path = ms-security-docs
-	url = https://github.com/pjfitzgibbons/contoso-health-partners.git
+	url = https://github.com/pjfitzgibbons/ms-security-docs.git
 [submodule "contoso-base-infra"]
 	path = contoso-base-infra
 	url = https://github.com/pjfitzgibbons/contoso-base-infra.git

@@ -13,7 +13,7 @@ git clone --recurse-submodules https://github.com/pjfitzgibbons/ms-security.git
 
 | Folder | Repo | Act |
 |---|---|---|
-| `ms-security-docs` | `contoso-health-partners` | 0 |
+| `ms-security-docs` | `ms-security-docs` | 0 |
 | `contoso-base-infra` | `contoso-base-infra` | 1 |
 | `patient-directory` | `contoso-patient-directory` | 1 |
 | `referral-intake` | `contoso-referral-intake` | 2 |
