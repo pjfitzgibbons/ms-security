@@ -22,6 +22,15 @@ git clone --recurse-submodules https://github.com/pjfitzgibbons/ms-security.git
 Submodule folders appear as each repo is added. The umbrella pins each one at a commit; a tag per
 Act records the state of all of them at that Act.
 
+## Repo configuration
+
+Every repo above, this one included, uses the same GitHub settings: `main` only, PRs required,
+squash merges, no force-push. The decision is
+[ADR 0004](ms-security-docs/docs/adr/0004-github-repo-configuration.md). Apply it, or re-apply it
+after the ADR changes, with
+[`ms-security-docs/tools/github/configure-repos.sh`](ms-security-docs/tools/github/configure-repos.sh)
+(`--dry-run` to preview). Run it on a new repo after its first push.
+
 ## AI use
 
 Work in this repository is generated with AI models, through Claude Code. Peter Fitzgibbons
